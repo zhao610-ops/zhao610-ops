@@ -1,16 +1,38 @@
-## Hi there 👋
+# 你好，我是赵逸轩（Yixuan Zhao）👋
 
-<!--
-**zhao610-ops/zhao610-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**2027 届计算机科学与技术本科生｜广州商学院｜英语六级（CET-6）**  
+聚焦 **AI 应用 / AI Agent 工作流落地** 与 **业务数据分析 / 数据运营**，现居广州番禺，寻找可长期实习（6 个月+）与转正的实习机会。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 核心开源项目
+
+| 项目仓库 | 方向 | 核心技术栈 | 项目亮点 |
+| :--- | :--- | :--- | :--- |
+| [**video-sport**](https://github.com/zhao610-ops/video-sport)<br>基于深度学习与智能体的足球战术分析系统（本科毕设） | CV + LLM Agent | Python · PyTorch · Roboflow Sports · SigLIP · DeepSeek Flash | 跑通「转播视频 → 目标检测追踪 → 球场关键点 2D 映射 → 逐帧站位与战术指标 → 知识库 + DeepSeek 问答」本机网页端闭环；严格区分可观测数据与画面外边界，内置映射质量检查与防幻觉问答。 |
+| [**fish**](https://github.com/zhao610-ops/fish)<br>微信公众号自动译刊 Agent 系统 | LLM 自动化流水线 | TypeScript · Deno · Docker · DeepSeek API · Jina / Firecrawl | 独立部署每日定时英文资讯译刊流水线，内置「翻译 + 审校」双 LLM 节点防幻觉、URL/正文指纹原子占位去重；通过 Prompt 与分段优化将日均 Token 成本由**数元压降至几毛钱**。 |
+
+---
+
+## 💼 实践经历
+
+* **广州敏哲咨询有限公司**｜AI Agent 应用 & 市场调研实习生（2026.06 – 2026.09）
+  * 参与快消品市场调研问卷设计、样本口径核对及 Excel 多维统计（频数/占比/交叉统计）报告交付。
+  * 参与内部调研 AI Agent 与消费者市场模拟引擎搭建：沉淀业务规则 Context、配置 4 节点工作流与人工复核回退机制，以人工出数为基准对照评测并推动试运行。
+* **广州成荟建筑科技有限公司**｜AI 视频剪辑实习生（2025.09）
+  * 探索可灵、即梦等生成式视频工具的提示词控制与内容生成流程。
+
+---
+
+## 🛠️ 技术栈与能力
+
+* **AI / Agent 工程**：LLM 工作流编排 · Prompt & Context Engineering · 防幻觉与输出 Schema 约束 · 基于人工基准的回归评测 · AI Coding（Codex / Cursor）
+* **开发与数据**：Python · TypeScript / Deno · SQL（多表关联、分组聚合、窗口函数）· Docker · Excel 数据分析与口径核验
+* **荣誉**：全国大学生数学建模竞赛省级优秀奖（编程手）· 全国大学生创新创业大赛优秀奖
+
+---
+
+## 📫 联系我
+
+* **邮箱**：`1945735821@qq.com`
+* **所在地**：广东省广州市番禺区（3 天内可到岗，可连续实习 6 个月及以上）
